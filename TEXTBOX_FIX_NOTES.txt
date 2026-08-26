@@ -1,0 +1,10 @@
+INTERFAITH MESSENGAR - FIX NOTES
+
+This build fixes the chat composer disappearing/collapsing on mobile:
+- Chat composer is forced to remain visible and at the bottom of the chat.
+- Chat footer cannot shrink away.
+- The message textarea is no longer disabled just because a media upload is in progress.
+- Mobile z-index/layout was strengthened so the footer is not covered by the mobile navigation.
+- Blocked private chats keep the composer visible and show "You blocked this contact"; sending remains disabled while blocked.
+- Private chat menu now changes from "Block" to "Unblock" after the block state is saved.
+- Group management UI now recognizes owner/admin users for group-management actions.
